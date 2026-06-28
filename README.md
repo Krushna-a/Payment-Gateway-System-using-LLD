@@ -63,7 +63,7 @@ ConcreteGateway (PhonePeGateway / StripeGateway)
 ```
 
 ## UML Diagram
-
+<img width="1201" height="871" alt="payment_gateway_uml_diagram" src="https://github.com/user-attachments/assets/81897a37-3f85-4954-849d-6985df616aac" />
 ---
 
 ## Component Breakdown
